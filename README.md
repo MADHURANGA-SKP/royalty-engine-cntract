@@ -91,3 +91,7 @@ If value flows to more than one party, this contract is the foundation.
 ### Events
 - `PaymentReceived`
 - `Withdrawal`
+
+## Diagram / Preview
+
+![Royalty Engine Diagram](royalty-engine-cntract.png)
